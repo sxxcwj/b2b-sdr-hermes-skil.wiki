@@ -22,4 +22,4 @@ CRM 选本地 JSON（`~/sdr-crm.json`），检索用内置 DuckDuckGo。
 上游 README 提到 [PulseAgent](https://pulseagent.io) 托管服务（内置 CRM、WhatsApp 中继和团队看板）。
 
 **Q：怎么贡献？**
-欢迎 Issue 和 PR。维护前请先读 [AGENTS.md](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/b2b-sdr-hermes-skill/AGENTS.md) 与 [docs/HANDOFF.md](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/b2b-sdr-hermes-skill/docs/HANDOFF.md)。
+欢迎 Issue 和 PR。维护前请先读 [AGENTS.md](https://github.com/sxxcwj/b2b-sdr-hermes-skill/blob/main/AGENTS.md) 与 [docs/HANDOFF.md](https://github.com/sxxcwj/b2b-sdr-hermes-skill/blob/main/docs/HANDOFF.md)。

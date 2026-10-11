@@ -30,4 +30,4 @@
 
 ## 许可
 
-MIT License，见 [LICENSE](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/LICENSE)。
+MIT License，见 [LICENSE](https://github.com/sxxcwj/b2b-sdr-hermes-skill/blob/main/LICENSE)。

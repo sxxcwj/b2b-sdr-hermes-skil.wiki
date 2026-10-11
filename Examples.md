@@ -1,6 +1,6 @@
 # Examples：汽配出口商配置
 
-来源：[examples/auto-parts-exporter.md](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/b2b-sdr-hermes-skill/examples/auto-parts-exporter.md)
+来源：[examples/auto-parts-exporter.md](https://github.com/sxxcwj/b2b-sdr-hermes-skill/blob/main/examples/auto-parts-exporter.md)
 
 ## 公司画像
 

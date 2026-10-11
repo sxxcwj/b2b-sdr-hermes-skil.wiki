@@ -1,6 +1,6 @@
 # Cron Schedules：定时巡检任务
 
-Skill 预置 7 个巡检任务，定义在 [cron/sdr-schedules.yaml](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/b2b-sdr-hermes-skill/cron/sdr-schedules.yaml)。**它们不会自动安装**：首次配置向导会引导你逐个 `hermes cron create`；该 YAML 用于手动或脚本化配置。
+Skill 预置 7 个巡检任务，定义在 [cron/sdr-schedules.yaml](https://github.com/sxxcwj/b2b-sdr-hermes-skill/blob/main/cron/sdr-schedules.yaml)。**它们不会自动安装**：首次配置向导会引导你逐个 `hermes cron create`；该 YAML 用于手动或脚本化配置。
 
 一次性导入：
 
@@ -26,6 +26,6 @@ cat cron/sdr-schedules.yaml | hermes cron import
 hermes cron create "New leads check" --schedule "0 */4 * * *" --instruction "Check CRM for status=new leads created today. If found, list them and suggest ICP scoring + first-touch message. If none, reply HEARTBEAT_OK."
 ```
 
-其余命令见 [SKILL.md](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/b2b-sdr-hermes-skill/SKILL.md) 的 *Pipeline Inspection* 一节。
+其余命令见 [SKILL.md](https://github.com/sxxcwj/b2b-sdr-hermes-skill/blob/main/SKILL.md) 的 *Pipeline Inspection* 一节。
 
-> 注：Cron 时间按 Hermes 运行环境的时区执行；[workspace/AGENTS.md](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/b2b-sdr-hermes-skill/workspace/AGENTS.md) 另有"按收件人营业时间发送"的时区表（如中东 UTC+3、欧洲 UTC+1 等，均为 09:00–17:00）。
+> 注：Cron 时间按 Hermes 运行环境的时区执行；[workspace/AGENTS.md](https://github.com/sxxcwj/b2b-sdr-hermes-skill/blob/main/workspace/AGENTS.md) 另有"按收件人营业时间发送"的时区表（如中东 UTC+3、欧洲 UTC+1 等，均为 09:00–17:00）。

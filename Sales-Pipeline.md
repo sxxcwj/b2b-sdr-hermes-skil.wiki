@@ -1,6 +1,6 @@
 # Sales Pipeline：10 阶段销售流程
 
-依据 [SKILL.md](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/b2b-sdr-hermes-skill/SKILL.md) 与 [workspace/AGENTS.md](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/b2b-sdr-hermes-skill/workspace/AGENTS.md)。
+依据 [SKILL.md](https://github.com/sxxcwj/b2b-sdr-hermes-skill/blob/main/SKILL.md) 与 [workspace/AGENTS.md](https://github.com/sxxcwj/b2b-sdr-hermes-skill/blob/main/workspace/AGENTS.md)。
 
 ## 角色定位
 
@@ -105,4 +105,4 @@ Day 0/1 个性化介绍 → Day 3 价值跟进 → Day 7 案例/直接推荐 →
 
 ## 记忆协议
 
-[workspace/AGENTS.md](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/b2b-sdr-hermes-skill/workspace/AGENTS.md) 描述了 4 层记忆：L1 MemOS、L2 主动摘要（65% token 时压缩）、L3 ChromaDB、L4 每日 12:00 CRM 快照。外联前用 `chroma:search` + `memory:search` 获取上下文。
+[workspace/AGENTS.md](https://github.com/sxxcwj/b2b-sdr-hermes-skill/blob/main/workspace/AGENTS.md) 描述了 4 层记忆：L1 MemOS、L2 主动摘要（65% token 时压缩）、L3 ChromaDB、L4 每日 12:00 CRM 快照。外联前用 `chroma:search` + `memory:search` 获取上下文。

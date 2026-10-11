@@ -25,7 +25,7 @@ npx skills add iPythoning/b2b-sdr-hermes-skill
 **方式 3：手动克隆**
 ```bash
 cd ~/.hermes/skills
-git clone https://github.com/sxxcwj/b2b-sdr-hermes-skil.git b2b-sdr-agent
+git clone https://github.com/sxxcwj/b2b-sdr-hermes-skill.git b2b-sdr-agent
 ```
 
 ## 首次配置
@@ -89,4 +89,4 @@ hermes skills install github:iPythoning/b2b-sdr-hermes-skill
 
 原有的 SOUL.md、MEMORY.md 和 CRM 数据会自动迁移。
 
-来源：[README.md](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/b2b-sdr-hermes-skill/README.md)、[SKILL.md](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/b2b-sdr-hermes-skill/SKILL.md)
+来源：[README.md](https://github.com/sxxcwj/b2b-sdr-hermes-skill/blob/main/README.md)、[SKILL.md](https://github.com/sxxcwj/b2b-sdr-hermes-skill/blob/main/SKILL.md)
