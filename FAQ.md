@@ -10,7 +10,7 @@ WhatsApp v2026.5.7+ 默认拒绝陌生人，需在 `.env` 或 `config.yaml` 设�
 `cron/sdr-schedules.yaml` 不会自动安装，需要通过配置向导或 `hermes cron import` 创建。见 [[Cron-Schedules]]。
 
 **Q：报告能用中文吗？**
-可以，设置 `sdr.owner_language` 为 `zh`。注意 [workspace/AGENTS.md](https://github.com/sxxcwj/b2b-sdr-hermes-skil/blob/main/b2b-sdr-hermes-skill/workspace/AGENTS.md) 中写的是"对客户一律英文回复、给 owner 的报告用中文"，而 SKILL.md / SOUL.md 写的是"用客户偏好的语言"，部署时请按自己的需要统一。
+可以，设置 `sdr.owner_language` 为 `zh`。Agent 用客户偏好的语言与客户沟通，给老板（owner）的报告、审批和通知用中文。
 
 **Q：不想依赖第三方服务？**
 CRM 选本地 JSON（`~/sdr-crm.json`），检索用内置 DuckDuckGo。

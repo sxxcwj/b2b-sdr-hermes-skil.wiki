@@ -11,7 +11,6 @@ SKILL.md 中声明的依赖：`requires_tools: [web_search]`，相关 Skill：`a
 
 ## 安装
 
-> ⚠️ 仓库内 README 给出的安装命令指向上游仓库 `iPythoning/b2b-sdr-hermes-skill`（根 README 中写作 `sxxcwj/b2b-sdr-hermes-skill`）。如需从本仓库安装，请注意本仓库名为 `sxxcwj/b2b-sdr-hermes-skil`，Skill 位于子目录 `b2b-sdr-hermes-skill/`。
 
 **方式 1：Hermes 一键安装（上游）**
 ```bash
